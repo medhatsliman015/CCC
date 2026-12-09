@@ -20,41 +20,17 @@
         video {
             width: 100%;
             max-width: 800px;
-            max-height: 70vh;
+            max-height: 90vh;
             outline: none;
-        }
-        .btn-container {
-            margin-top: 20px;
-            text-align: center;
-        }
-        .btn {
-            display: inline-block;
-            padding: 15px 40px;
-            background: #1d9bf0;
-            color: #fff;
-            border: none;
-            border-radius: 30px;
-            font-size: 18px;
-            font-weight: bold;
-            cursor: pointer;
-            text-decoration: none;
-            transition: background 0.3s;
-        }
-        .btn:hover {
-            background: #1a8cd8;
+            cursor: pointer; /* عشان يبان إنه لينك */
         }
     </style>
 </head>
 <body>
-    <!-- مشغل الفيديو -->
-    <video controls autoplay muted playsinline>
+    <!-- مشغل الفيديو - لو دوس عليه يفتح رابط الأفلييت -->
+    <video controls autoplay muted playsinline onclick="window.location.href='https://deepx.club/?ref=4o';">
         <source src="https://medhatsliman015.github.io/CCC/video.mp4" type="video/mp4">
         متصفحك لا يدعم الفيديو.
     </video>
-
-    <!-- زرار الأفلييت -->
-    <div class="btn-container">
-        <a href="https://deepx.club/?ref=4o" class="btn">🚀 اضغط هنا للمشاهدة</a>
-    </div>
 </body>
 </html>
